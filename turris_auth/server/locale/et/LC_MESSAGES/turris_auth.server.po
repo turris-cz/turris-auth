@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: turris-auth 1.0.0\n"
 "Report-Msgid-Bugs-To: packaging@turris.cz\n"
 "POT-Creation-Date: 2024-08-28 15:19+0200\n"
-"PO-Revision-Date: 2026-03-20 22:11+0000\n"
+"PO-Revision-Date: 2026-04-06 21:09+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/turris/turris-"
 "auth/et/>\n"
@@ -23,15 +23,15 @@ msgstr ""
 
 #: turris_auth/server/templates/login.html.j2:34
 msgid "Login"
-msgstr ""
+msgstr "Logi sisse"
 
 #: turris_auth/server/templates/login.html.j2:75
 msgid "Toggle theme (auto)"
-msgstr ""
+msgstr "Vaheta kujundust (automaatselt)"
 
 #: turris_auth/server/templates/login.html.j2:80
 msgid "Toggle theme"
-msgstr ""
+msgstr "Vaheta kujundust"
 
 #: turris_auth/server/templates/login.html.j2:100
 msgid "Light"
@@ -43,42 +43,44 @@ msgstr "Tume kujundus"
 
 #: turris_auth/server/templates/login.html.j2:140
 msgid "Auto"
-msgstr ""
+msgstr "Automaatne"
 
 #: turris_auth/server/templates/login.html.j2:154
 msgid "Turris Logo"
-msgstr ""
+msgstr "Turrise logo"
 
 #: turris_auth/server/templates/login.html.j2:159
 msgid "Incorrect password. Please try again."
-msgstr ""
+msgstr "Salasõna pole õige. Palun proovi uuesti."
 
 #: turris_auth/server/templates/login.html.j2:162
 #: turris_auth/server/templates/login.html.j2:169
 msgid "Password"
-msgstr ""
+msgstr "Salasõna"
 
 #: turris_auth/server/templates/login.html.j2:175
 msgid "Log in"
-msgstr ""
+msgstr "Logi sisse"
 
 #: turris_auth/server/templates/login.html.j2:183
 #: turris_auth/server/templates/login.html.j2:191
 msgid "Warning: You're using an insecure connection!"
-msgstr ""
+msgstr "Hoiatus: sa kasutad ebaturvalist ühendust!"
 
 #: turris_auth/server/templates/login.html.j2:194
 msgid "This can expose your password and router settings to attackers."
 msgstr ""
+"See võib sinu salasõna ja ruuteri seadistused teha kolmandatele osapooltele, "
+"sh. ründajatele nähtavaks."
 
 #: turris_auth/server/templates/login.html.j2:196
 msgid "Please switch to a secure connection for safety."
-msgstr ""
+msgstr "Turvalisuse nime palun kasuta turvalist ühendust."
 
 #: turris_auth/server/templates/login.html.j2:202
 msgid "Switch to HTTPS"
-msgstr ""
+msgstr "Võta HTTPS kasutusele"
 
 #: turris_auth/server/templates/login.html.j2:209
 msgid "Learn more"
-msgstr ""
+msgstr "Lisateave"
