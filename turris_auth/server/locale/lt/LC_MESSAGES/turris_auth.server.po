@@ -1,0 +1,87 @@
+# Lithuanian translations for turris-auth.
+# Copyright (C) 2026 CZ.NIC z.s.p.o. (https://www.nic.cz/)
+# This file is distributed under the same license as the turris-auth
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: turris-auth 1.0.0\n"
+"Report-Msgid-Bugs-To: packaging@turris.cz\n"
+"POT-Creation-Date: 2026-10-19 15:20+0300\n"
+"PO-Revision-Date: 2026-09-04 14:03+0000\n"
+"Last-Translator: Fln <weblate.org@fln.lt>\n"
+"Language: lt\n"
+"Language-Team: Lithuanian <https://hosted.weblate.org/projects/turris"
+"/turris-auth/lt/>\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: turris_auth/server/templates/login.html.j2:34
+msgid "Login"
+msgstr "Prisijungimas"
+
+#: turris_auth/server/templates/login.html.j2:47
+msgid "Toggle theme (auto)"
+msgstr "Keisti temą (auto)"
+
+#: turris_auth/server/templates/login.html.j2:52
+msgid "Toggle theme"
+msgstr "Keisti temą"
+
+#: turris_auth/server/templates/login.html.j2:72
+msgid "Light"
+msgstr "Šviesi"
+
+#: turris_auth/server/templates/login.html.j2:92
+msgid "Dark"
+msgstr "Tamsi"
+
+#: turris_auth/server/templates/login.html.j2:112
+msgid "Auto"
+msgstr "Auto"
+
+#: turris_auth/server/templates/login.html.j2:126
+msgid "Turris Logo"
+msgstr "Turris logotipas"
+
+#: turris_auth/server/templates/login.html.j2:131
+msgid "Incorrect password. Please try again."
+msgstr "Neteisingas slaptažodis. Bandykite dar kartą."
+
+#: turris_auth/server/templates/login.html.j2:134
+#: turris_auth/server/templates/login.html.j2:141
+msgid "Password"
+msgstr "Slaptažodis"
+
+#: turris_auth/server/templates/login.html.j2:147
+msgid "Log in"
+msgstr "Prisijungti"
+
+#: turris_auth/server/templates/login.html.j2:155
+#: turris_auth/server/templates/login.html.j2:160
+msgid "Warning: You're using an insecure connection!"
+msgstr "Įspėjimas: Naudojate nesaugų ryšį!"
+
+#: turris_auth/server/templates/login.html.j2:163
+msgid "This can expose your password and router settings to attackers."
+msgstr ""
+"Tai gali atskleisti jūsų slaptažodį ir maršrutizatoriaus nustatymus "
+"įsilaužėliams."
+
+#: turris_auth/server/templates/login.html.j2:165
+msgid "Please switch to a secure connection for safety."
+msgstr "Apsaugai naudokite saugų ryšio kanalą."
+
+#: turris_auth/server/templates/login.html.j2:171
+msgid "Switch to HTTPS"
+msgstr "Perjungti į HTTPS"
+
+#: turris_auth/server/templates/login.html.j2:178
+msgid "Learn more"
+msgstr "Sužinokite daugiau"
+

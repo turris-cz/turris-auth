@@ -1,85 +1,84 @@
 # Czech translations for turris-auth.
-# Copyright (C) 2024 CZ.NIC z.s.p.o. (https://www.nic.cz/)
+# Copyright (C) 2026 CZ.NIC z.s.p.o. (https://www.nic.cz/)
 # This file is distributed under the same license as the turris-auth
 # project.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2024.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: turris-auth 0.2.0\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2024-08-28 15:19+0200\n"
-"PO-Revision-Date: 2024-11-15 13:00+0000\n"
-"Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/turris/turris-auth/"
-"cs/>\n"
+"POT-Creation-Date: 2026-10-19 15:20+0300\n"
+"PO-Revision-Date: 2026-09-04 14:03+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language: cs\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/turris/turris-"
+"auth/cs/>\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 5.9-dev\n"
-"Generated-By: Babel 2.16.0\n"
+"Generated-By: Babel 2.18.0\n"
 
 #: turris_auth/server/templates/login.html.j2:34
 msgid "Login"
 msgstr "Přihlášení"
 
-#: turris_auth/server/templates/login.html.j2:75
+#: turris_auth/server/templates/login.html.j2:47
 msgid "Toggle theme (auto)"
 msgstr "Přepnout motiv vzhledu (auto)"
 
-#: turris_auth/server/templates/login.html.j2:80
+#: turris_auth/server/templates/login.html.j2:52
 msgid "Toggle theme"
 msgstr "Přepnout motiv vzhledu"
 
-#: turris_auth/server/templates/login.html.j2:100
+#: turris_auth/server/templates/login.html.j2:72
 msgid "Light"
 msgstr "Světlý"
 
-#: turris_auth/server/templates/login.html.j2:120
+#: turris_auth/server/templates/login.html.j2:92
 msgid "Dark"
 msgstr "Tmavý"
 
-#: turris_auth/server/templates/login.html.j2:140
+#: turris_auth/server/templates/login.html.j2:112
 msgid "Auto"
 msgstr "Automaticky"
 
-#: turris_auth/server/templates/login.html.j2:154
+#: turris_auth/server/templates/login.html.j2:126
 msgid "Turris Logo"
 msgstr "Logo Turris"
 
-#: turris_auth/server/templates/login.html.j2:159
+#: turris_auth/server/templates/login.html.j2:131
 msgid "Incorrect password. Please try again."
 msgstr "Nesprávné heslo. Zkuste to prosím znovu."
 
-#: turris_auth/server/templates/login.html.j2:162
-#: turris_auth/server/templates/login.html.j2:169
+#: turris_auth/server/templates/login.html.j2:134
+#: turris_auth/server/templates/login.html.j2:141
 msgid "Password"
 msgstr "Heslo"
 
-#: turris_auth/server/templates/login.html.j2:175
+#: turris_auth/server/templates/login.html.j2:147
 msgid "Log in"
 msgstr "Přihlášení"
 
-#: turris_auth/server/templates/login.html.j2:183
-#: turris_auth/server/templates/login.html.j2:191
+#: turris_auth/server/templates/login.html.j2:155
+#: turris_auth/server/templates/login.html.j2:160
 msgid "Warning: You're using an insecure connection!"
 msgstr "Varování: Používáte nezabezpečené připojení!"
 
-#: turris_auth/server/templates/login.html.j2:194
+#: turris_auth/server/templates/login.html.j2:163
 msgid "This can expose your password and router settings to attackers."
 msgstr "To může zpřístupnit vaše heslo a nastavení směrovače útočníkům."
 
-#: turris_auth/server/templates/login.html.j2:196
+#: turris_auth/server/templates/login.html.j2:165
 msgid "Please switch to a secure connection for safety."
 msgstr "Pro svou bezpečnost prosím přepněte na zabezpečené připojení."
 
-#: turris_auth/server/templates/login.html.j2:202
+#: turris_auth/server/templates/login.html.j2:171
 msgid "Switch to HTTPS"
 msgstr "Přepnout na HTTPS"
 
-#: turris_auth/server/templates/login.html.j2:209
+#: turris_auth/server/templates/login.html.j2:178
 msgid "Learn more"
 msgstr "Více informací"
 
@@ -109,3 +108,4 @@ msgstr "Více informací"
 
 #~ msgid "Click here to redirect to secure protocol."
 #~ msgstr "Pro přesměrování na zabezpečený protokol klikněte sem."
+
