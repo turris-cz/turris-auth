@@ -10,7 +10,7 @@ from . import Server
 from .config import config
 
 
-def strtobool (val):
+def strtobool(val):
     """ Copied from depracated python module distutils
 
     Convert a string representation of truth to true (1) or false (0).
