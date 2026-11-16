@@ -10,10 +10,11 @@ Copyright 2021-2024, CZ.NIC z.s.p.o. (https://www.nic.cz/)
         <script type="text/javascript">
             if (location.protocol !== 'https:') {
                 var href_ssl = location.href.replace("http://", "https://");
-                fetch(href_ssl).then(function(response) {
-                    if (response.ok)
-                        location.replace(href_ssl);
-                }).catch(error => {});
+                // "no-cors" resolves only if HTTPS is reachable with a trusted
+                // certificate, without requiring CORS headers on the server.
+                fetch(href_ssl, { method: "HEAD", mode: "no-cors", cache: "no-store" })
+                    .then(function() { location.replace(href_ssl); })
+                    .catch(function() {});
             }
         </script>
         <link rel="icon" type="image/png" id="light-scheme-favicon" href="" />
