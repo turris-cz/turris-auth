@@ -87,11 +87,7 @@ class Server:
             if (environ.get("HTTP_X_REQUESTED_WITH") or "") == "":
                 start_response(
                     STATUS_SEE_OTHER,
-                    [
-                        ("Location", f"/login?{environ['REQUEST_URI']}"),
-                        # We allow here any origin as we are attempting redirect to different router's URL which is cross-site
-                        ("Access-Control-Allow-Origin", "*"),
-                    ],
+                    [("Location", f"/login?{environ['REQUEST_URI']}")],
                 )
             else:  # X-Requested-With header is not used by browser but should be specified by AJAX requests
                 start_response(STATUS_UNAUTHORIZED, [])
@@ -127,11 +123,7 @@ class Server:
             return []
         if not password.is_set():
             return self._login_new_session(environ, start_response)
-        # We allow here any origin as we are attempting redirect to https which is cross-site
-        start_response(
-            STATUS_OK,
-            [("Content-type", "text/html"), ("Access-Control-Allow-Origin", "*")],
-        )
+        start_response(STATUS_OK, [("Content-type", "text/html")])
         return [
             self.pages.login(
                 foris_language(), insecure=environ["REQUEST_SCHEME"] == "http"
@@ -181,9 +173,6 @@ class Server:
         )
         start_response(
             STATUS_OK,
-            [
-                ("Content-type", "application/json"),
-                ("Access-Control-Allow-Origin", "*"),
-            ],
+            [("Content-type", "application/json")],
         )
         return [res]

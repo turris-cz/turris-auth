@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Removed Access-Control-Allow-Origin headers; HTTPS availability on the login page is now probed with a no-cors request
+
 ## [1.3.2] - 2026-10-23
 
 ### Added
