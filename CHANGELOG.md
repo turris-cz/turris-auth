@@ -7,9 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Removed
+## [1.4.0] - 2026-12-02
 
-- Removed Access-Control-Allow-Origin headers; HTTPS availability on the login page is now probed with a no-cors request
+### Changed
+
+- Removed Access-Control-Allow-Origin headers
 
 ## [1.3.2] - 2026-10-23
 
@@ -140,7 +142,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - initial version of turris-auth with support for current Foris password
 
-[unreleased]: https://gitlab.nic.cz/turris/turris-auth/-/compare/v1.3.2...master
+[unreleased]: https://gitlab.nic.cz/turris/turris-auth/-/compare/v1.4.0...master
+[1.4.0]: https://gitlab.nic.cz/turris/turris-auth/-/compare/v1.3.2...v1.4.0
 [1.3.2]: https://gitlab.nic.cz/turris/turris-auth/-/compare/v1.3.1...v1.3.2
 [1.3.1]: https://gitlab.nic.cz/turris/turris-auth/-/compare/v1.3.0...v1.3.1
 [1.3.0]: https://gitlab.nic.cz/turris/turris-auth/-/compare/v1.2.0...v1.3.0
